@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glassmorphism UI - Ready for JS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="glass-card">
+      <div class="file-info">
+        <div class="icon-wrapper">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"
+            ></path>
+            <polyline points="13 2 13 9 20 9"></polyline>
+          </svg>
+        </div>
+        <div class="details">
+          <h3>System_Update_v2.zip</h3>
+          <p id="fileStatus">Downloading... • 2.4 GB</p>
+        </div>
+      </div>
+
+      <div class="progress-section">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressBar"></div>
+        </div>
+        <div class="progress-stats">
+          <span id="progressText">0%</span>
+          <span id="timeText">Calculating...</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-start" id="startBtn">Start</button>
+        <button class="btn btn-pause" id="pauseBtn">Pause</button>
+        <button class="btn btn-cancel" id="cancelBtn">Cancel</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
